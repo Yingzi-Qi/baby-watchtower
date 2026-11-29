@@ -2,94 +2,106 @@
   "states": {
     "health": {
       "failures": 0,
-      "passes": 1530
+      "passes": 1531
     },
     "latency-asset": {
       "failures": 0,
-      "passes": 3775
+      "passes": 3776
     },
     "latency-page": {
       "failures": 0,
-      "passes": 953
+      "passes": 954
     },
     "litscan-asset": {
       "failures": 0,
-      "passes": 1720
+      "passes": 1721
     },
     "litscan-page": {
       "failures": 0,
-      "passes": 1720
+      "passes": 1721
     },
     "samples": {
       "failures": 0,
-      "passes": 366
+      "passes": 367
     },
     "summary": {
       "failures": 0,
-      "passes": 668
+      "passes": 669
     },
     "venue-aster": {
       "failures": 0,
-      "passes": 366
+      "passes": 367
     },
     "venue-extended": {
       "failures": 0,
-      "passes": 366
+      "passes": 367
     },
     "venue-hyperliquid": {
       "failures": 0,
-      "passes": 366
+      "passes": 367
     },
     "venue-lighter": {
       "failures": 0,
-      "passes": 366
+      "passes": 367
     },
     "venue-nado": {
-      "failures": 366,
+      "failures": 367,
       "passes": 0
     },
     "zero-samples": {
       "failures": 0,
-      "passes": 7
+      "passes": 8
     },
     "zero-summary": {
       "failures": 0,
-      "passes": 668
+      "passes": 669
     },
     "quality-invalid": {
       "failures": 0,
-      "passes": 12003
+      "passes": 12004
     },
     "quality-coverage": {
       "failures": 0,
-      "passes": 668
+      "passes": 669
     },
     "quality-frozen": {
       "failures": 0,
-      "passes": 366
+      "passes": 367
     },
     "quality-spike": {
-      "failures": 1,
+      "failures": 2,
       "passes": 0
     },
     "quality-statistics": {
       "failures": 0,
-      "passes": 668
+      "passes": 669
     },
     "quality-consistency": {
       "failures": 0,
-      "passes": 668
+      "passes": 669
     },
     "litscan-render": {
       "failures": 0,
-      "passes": 3775
+      "passes": 3776
     },
     "latency-render": {
       "failures": 0,
-      "passes": 3269
+      "passes": 3270
     }
   },
   "incidents": [
+    {
+      "id": "quality-spike-2026-11-29T23:20:56.326Z",
+      "check_id": "quality-spike",
+      "site": "latency",
+      "name": "Latency spike",
+      "severity": "warning",
+      "detail": "extended/single/post_only/1: p95 164.8 ms vs usual 25.7 ms (over 3× and +50 ms)",
+      "opened_at": "2026-11-29T23:20:56.326Z",
+      "resolved_at": null,
+      "open_sent": 0,
+      "recovery_sent": 0
+    },
     {
       "id": "zero-samples-2026-11-29T22:35:46.473Z",
       "check_id": "zero-samples",
@@ -2504,6 +2516,10 @@
     }
   ],
   "history": [
+    {
+      "checked_at": "2026-11-29T23:20:56.326Z",
+      "issues": 2
+    },
     {
       "checked_at": "2026-11-29T23:16:01.465Z",
       "issues": 2
@@ -10563,23 +10579,19 @@
     {
       "checked_at": "2026-11-23T00:25:51.244Z",
       "issues": 4
-    },
-    {
-      "checked_at": "2026-11-23T00:21:10.285Z",
-      "issues": 4
     }
   ],
   "snapshot": {
-    "checkedAt": "2026-11-29T23:16:01.465Z",
+    "checkedAt": "2026-11-29T23:20:56.326Z",
     "checks": [
       {
         "id": "health",
         "site": "latency",
         "name": "Benchmark service health",
         "status": "ok",
-        "detail": "Service reports true; updated 2026-11-29T23:16:00.561972356Z",
+        "detail": "Service reports true; updated 2026-11-29T23:20:55.564674729Z",
         "url": "https://latency.perps.trading/api/bench/health",
-        "ms": 433
+        "ms": 259
       },
       {
         "id": "latency-asset",
@@ -10588,7 +10600,7 @@
         "status": "ok",
         "detail": "Entry point is reachable; execution is not tested",
         "url": "https://latency.perps.trading/assets/index-DLJfIsWu.js",
-        "ms": 59
+        "ms": 61
       },
       {
         "id": "latency-page",
@@ -10597,7 +10609,7 @@
         "status": "ok",
         "detail": "HTTP 200 with expected page title",
         "url": "https://latency.perps.trading/",
-        "ms": 533
+        "ms": 372
       },
       {
         "id": "litscan-asset",
@@ -10606,7 +10618,7 @@
         "status": "ok",
         "detail": "Entry point is reachable; execution is not tested",
         "url": "https://litscan.io/assets/index-BFK3vqVi.js",
-        "ms": 114
+        "ms": 94
       },
       {
         "id": "litscan-page",
@@ -10615,7 +10627,7 @@
         "status": "ok",
         "detail": "HTTP 200 with expected page title",
         "url": "https://litscan.io/",
-        "ms": 2237
+        "ms": 1935
       },
       {
         "id": "samples",
@@ -10624,23 +10636,23 @@
         "status": "ok",
         "detail": "1000 returned samples; per-venue checks use the last 15 minutes",
         "url": "https://latency.perps.trading/api/bench/latency-series?window=15m&limit=1000",
-        "ms": 1224
+        "ms": 960
       },
       {
         "id": "summary",
         "site": "latency",
         "name": "Summary data & freshness",
         "status": "ok",
-        "detail": "10 summary rows; updated 2026-11-29T23:16:00.62259167Z",
+        "detail": "10 summary rows; updated 2026-11-29T23:20:55.870720367Z",
         "url": "https://latency.perps.trading/api/bench/latest?window=24h",
-        "ms": 537
+        "ms": 606
       },
       {
         "id": "venue-aster",
         "site": "latency",
         "name": "aster data continuity",
         "status": "ok",
-        "detail": "39s since successful sample; 0/15 recent samples failed",
+        "detail": "34s since successful sample; 0/15 recent samples failed",
         "url": "https://latency.perps.trading/api/bench/latency-series?window=15m&limit=1000"
       },
       {
@@ -10648,7 +10660,7 @@
         "site": "latency",
         "name": "extended data continuity",
         "status": "ok",
-        "detail": "11s since successful sample; 0/15 recent samples failed",
+        "detail": "6s since successful sample; 0/15 recent samples failed",
         "url": "https://latency.perps.trading/api/bench/latency-series?window=15m&limit=1000"
       },
       {
@@ -10656,7 +10668,7 @@
         "site": "latency",
         "name": "hyperliquid data continuity",
         "status": "ok",
-        "detail": "22s since successful sample; 0/15 recent samples failed",
+        "detail": "18s since successful sample; 0/15 recent samples failed",
         "url": "https://latency.perps.trading/api/bench/latency-series?window=15m&limit=1000"
       },
       {
@@ -10664,7 +10676,7 @@
         "site": "latency",
         "name": "lighter data continuity",
         "status": "ok",
-        "detail": "35s since successful sample; 0/15 recent samples failed",
+        "detail": "30s since successful sample; 0/15 recent samples failed",
         "url": "https://latency.perps.trading/api/bench/latency-series?window=15m&limit=1000"
       },
       {
@@ -10769,21 +10781,21 @@
         "name": "lighter",
         "count": 15,
         "failed": 0,
-        "age": 34.639,
+        "age": 30.072,
         "status": "ok"
       },
       {
         "name": "hyperliquid",
         "count": 15,
         "failed": 0,
-        "age": 22.101,
+        "age": 17.505,
         "status": "ok"
       },
       {
         "name": "extended",
         "count": 15,
         "failed": 0,
-        "age": 10.754,
+        "age": 6.165,
         "status": "ok"
       },
       {
@@ -10797,31 +10809,26 @@
         "name": "aster",
         "count": 15,
         "failed": 0,
-        "age": 38.985,
+        "age": 34.421,
         "status": "ok"
       }
     ]
   },
   "qualityMemory": {
     "categories": {
-      "aster/single/post_only/1": 1795994161465,
-      "aster/batch/post_only/5": 1795994161465,
-      "extended/single/post_only/1": 1795994161465,
-      "extended/batch/post_only/5": 1795994161465,
-      "hyperliquid/single/market/1": 1795994161465,
-      "hyperliquid/single/post_only/1": 1795994161465,
-      "lighter/single/market/1": 1795994161465,
-      "lighter/batch/post_only/5": 1795994161465,
-      "lighter/single/post_only/1": 1795994161465,
-      "lighter_free/single/market/1": 1795994161465
+      "aster/single/post_only/1": 1795994456326,
+      "aster/batch/post_only/5": 1795994456326,
+      "extended/single/post_only/1": 1795994456326,
+      "extended/batch/post_only/5": 1795994456326,
+      "hyperliquid/single/market/1": 1795994456326,
+      "hyperliquid/single/post_only/1": 1795994456326,
+      "lighter/single/market/1": 1795994456326,
+      "lighter/batch/post_only/5": 1795994456326,
+      "lighter/single/post_only/1": 1795994456326,
+      "lighter_free/single/market/1": 1795994456326
     },
     "baselines": {
       "hyperliquid/single/post_only/1": [
-        {
-          "at": 1795972851251,
-          "p50": 736.504501,
-          "p95": 896.92385
-        },
         {
           "at": 1795973146282,
           "p50": 711.883911,
@@ -11176,14 +11183,14 @@
           "at": 1795994161465,
           "p50": 683.940278,
           "p95": 872.247975
+        },
+        {
+          "at": 1795994456326,
+          "p50": 678.834059,
+          "p95": 794.388979
         }
       ],
       "aster/single/post_only/1": [
-        {
-          "at": 1795972851251,
-          "p50": 105.79849,
-          "p95": 128.98027
-        },
         {
           "at": 1795973146282,
           "p50": 108.1961,
@@ -11538,14 +11545,14 @@
           "at": 1795994161465,
           "p50": 104.458558,
           "p95": 172.65976
+        },
+        {
+          "at": 1795994456326,
+          "p50": 105.23692,
+          "p95": 172.65976
         }
       ],
       "lighter/single/post_only/1": [
-        {
-          "at": 1795972851251,
-          "p50": 7.833513,
-          "p95": 11.747293
-        },
         {
           "at": 1795973146282,
           "p50": 7.833513,
@@ -11900,14 +11907,14 @@
           "at": 1795994161465,
           "p50": 8.399406,
           "p95": 20.310269
+        },
+        {
+          "at": 1795994456326,
+          "p50": 6.974356,
+          "p95": 15.872028
         }
       ],
       "extended/single/post_only/1": [
-        {
-          "at": 1795972851251,
-          "p50": 14.782497,
-          "p95": 29.070662
-        },
         {
           "at": 1795973146282,
           "p50": 13.976215,
@@ -12261,6 +12268,11 @@
         {
           "at": 1795994161465,
           "p50": 14.150373,
+          "p95": 164.83945
+        },
+        {
+          "at": 1795994456326,
+          "p50": 14.564502,
           "p95": 164.83945
         }
       ],
